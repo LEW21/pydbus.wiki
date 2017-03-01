@@ -29,7 +29,7 @@ Download then create an Anaconda environment in a user directory using the Anaco
     ;unpack them, should all go into ./usr/
     for rpm in *rpm; do rpm2cpio $rpm | cpio -idmv; done
     ;copy the necessary to where the new environment will find them
-    cp -a usr/lib64/* ~/permanet/anaconda3/envs/py36/lib/
+    cp -a usr/lib64/* ~/anaconda3/envs/py36/lib/
     ; Now, test:
     python3.6
     Python 3.6.0 |Continuum Analytics, Inc.| (default, Dec 23 2016, 12:22:00) 
